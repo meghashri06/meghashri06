@@ -143,8 +143,6 @@ I am a **B.Tech Information Technology Student**, **Aspiring Software Engineer**
 ## 💼 Experience & Community
 
 - **Google Student Ambassador 2026** — Student Ambassador
-- **Microsoft Student Ambassador** — Registered
-- **Internshala Student Partner** — Student Partner
 - **Bixcell Institute of Technology, Karur** — Frontend Development
 - **YugaYatra Retail OPC Private Limited** — Web Development
 
