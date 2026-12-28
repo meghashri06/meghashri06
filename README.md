@@ -12,4 +12,13 @@
 <img src="honours.svg" width="100%" alt="Honours" />
 <img src="wins.svg" width="100%" alt="Top 20 AICCI Startup Summit, Top 50 SIH internal selection, Second Prize Science Expo, NPTEL Silver" />
 
-<p align="center"><a href="mailto:meghashrichandrasekaren@gmail.com">📨 Email</a> · <a href="https://www.linkedin.com/in/meghashri-chandrasekaran-854985378/">LinkedIn</a> · <a href="https://leetcode.com/u/Meghashri06/">LeetCode</a></p>
+<img src="journey.svg" width="100%" alt="Journey" />
+<img src="timeline.svg" width="100%" alt="Higher Secondary 91% in 2025, B.Tech IT, Google Student Ambassador 2026, Frontend Developer Intern at Bixcel" />
+<img src="connect.svg" width="100%" alt="Let's Connect" />
+<p align="center">
+<a href="mailto:meghashrichandrasekaren@gmail.com"><img src="email.svg" width="32%" alt="Email Meghashri" /></a>
+<a href="https://www.linkedin.com/in/meghashri-chandrasekaran-854985378/"><img src="linkedin.svg" width="32%" alt="LinkedIn" /></a>
+<a href="https://leetcode.com/u/Meghashri06/"><img src="leetcode.svg" width="32%" alt="LeetCode" /></a>
+</p>
+
+<img src="footer.svg" width="100%" alt="Thanks for stopping by. Let's build something together." />
