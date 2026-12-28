@@ -1,15 +1,15 @@
-<img src="assets/player.svg" width="100%" alt="Meghashri Chandrasekaran, frontend developer, founder of AUVEXZA" />
-
+<img src="hero.svg" width="100%" alt="Meghashri Chandrasekaran, frontend developer and founder of AUVEXZA" />
+<img src="about.svg" width="100%" alt="About" />
+<img src="pass.svg" width="100%" alt="About me and skills: HTML, CSS, JavaScript, React, Java, Python, C, C++, DSA, DBMS" />
+<img src="work.svg" width="100%" alt="My Work" />
 <p align="center">
-<a href="https://github.com/meghashri07/Auraring"><img src="assets/auraring.svg" width="49%" alt="Aura Ring AI prototype" /></a>
-<a href="https://github.com/meghashri07/Mysafeapp"><img src="assets/mysafe.svg" width="49%" alt="MySafe safety app" /></a>
-<a href="https://github.com/meghashri07/auto_attendance"><img src="assets/attendance.svg" width="49%" alt="Automatic attendance" /></a>
-<a href="https://github.com/meghashri07/vyntra-intelligent-travel"><img src="assets/vyntra.svg" width="49%" alt="Vyntra travel prototype" /></a>
+<a href="https://github.com/meghashri07/Auraring"><img src="auraring.svg" width="49%" alt="Aura Ring AI prototype" /></a>
+<a href="https://github.com/meghashri07/Mysafeapp"><img src="mysafe.svg" width="49%" alt="MySafe safety app" /></a>
+<a href="https://github.com/meghashri07/auto_attendance"><img src="attendance.svg" width="49%" alt="Automatic attendance" /></a>
+<a href="https://github.com/meghashri07/vyntra-intelligent-travel"><img src="vyntra.svg" width="49%" alt="Vyntra travel prototype" /></a>
 </p>
 
-<img src="assets/map.svg" width="100%" alt="Achievements map" />
+<img src="honours.svg" width="100%" alt="Honours" />
+<img src="wins.svg" width="100%" alt="Top 20 AICCI Startup Summit, Top 50 SIH internal selection, Second Prize Science Expo, NPTEL Silver" />
 
-<p align="center"><b>Current mission:</b> Frontend Developer Intern at Bixcel · Google Student Ambassador 2026 · B.Tech IT, 2029<br/>
-<b>Next mission:</b> a software or web developer internship with your team</p>
-
-<h3 align="center"><a href="mailto:meghashrichandrasekaren@gmail.com">🎮 Invite to your team</a> · <a href="https://www.linkedin.com/in/meghashri-chandrasekaran-854985378/">LinkedIn</a> · <a href="https://leetcode.com/u/Meghashri06/">LeetCode</a></h3>
+<p align="center"><a href="mailto:meghashrichandrasekaren@gmail.com">📨 Email</a> · <a href="https://www.linkedin.com/in/meghashri-chandrasekaran-854985378/">LinkedIn</a> · <a href="https://leetcode.com/u/Meghashri06/">LeetCode</a></p>
