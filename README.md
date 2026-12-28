@@ -13,7 +13,7 @@
 <img src="wins.svg" width="100%" alt="Top 20 AICCI Startup Summit, Top 50 SIH internal selection, Second Prize Science Expo, NPTEL Silver" />
 
 <img src="journey.svg" width="100%" alt="Journey" />
-<img src="timeline.svg" width="100%" alt="Higher Secondary 91% in 2025, B.Tech IT, Google Student Ambassador 2026, Frontend Developer Intern at Bixcel" />
+<img src="timeline.svg" width="100%" alt="Journey: Higher Secondary, B.Tech IT, Frontend and Full Stack internship at Bixcel, Web Development at YugaYatra Retail, Google Student Ambassador 2026" />
 <img src="connect.svg" width="100%" alt="Let's Connect" />
 <p align="center">
 <a href="mailto:meghashrichandrasekaren@gmail.com"><img src="email.svg" width="32%" alt="Email Meghashri" /></a>
