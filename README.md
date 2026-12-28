@@ -14,6 +14,8 @@
 
 <img src="journey.svg" width="100%" alt="Journey" />
 <img src="timeline.svg" width="100%" alt="Journey: Higher Secondary, B.Tech IT, Frontend and Full Stack internship at Bixcel, Web Development at YugaYatra Retail, Google Student Ambassador 2026" />
+<img src="statstitle.svg" width="100%" alt="GitHub Stats" />
+<img src="stats.svg" width="100%" alt="Live GitHub statistics: contributions, repositories and languages" />
 <img src="connect.svg" width="100%" alt="Let's Connect" />
 <p align="center">
 <a href="mailto:meghashrichandrasekaren@gmail.com"><img src="email.svg" width="32%" alt="Email Meghashri" /></a>
