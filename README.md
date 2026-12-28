@@ -1,4 +1,4 @@
-<img src="hero.svg" width="100%" alt="Meghashri Chandrasekaran, frontend developer and founder of AUVEXZA" />
+<img src="hero.webp" width="100%" alt="Meghashri Chandrasekaran, frontend developer and founder of AUVEXZA" />
 <img src="about.svg" width="100%" alt="About" />
 <img src="pass.svg" width="100%" alt="About me and skills: HTML, CSS, JavaScript, React, Java, Python, C, C++, DSA, DBMS" />
 <img src="work.svg" width="100%" alt="My Work" />
