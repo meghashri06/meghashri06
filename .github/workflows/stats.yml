@@ -1,7 +1,7 @@
 name: Update profile stats
 on:
   schedule:
-    - cron: "30 0 * * *"   # 6:00 AM India time, daily
+    - cron: "7,37 * * * *"   # every 30 minutes
   workflow_dispatch:
   push:
     branches: [main]

@@ -1,4 +1,4 @@
-"""Draws stats.svg from live GitHub data. Run daily by .github/workflows/stats.yml."""
+"""Draws stats.svg from live GitHub data. Run every 30 minutes by .github/workflows/stats.yml."""
 import datetime as dt, html, json, math, os, sys, urllib.request
 
 USER = "meghashri06"
